@@ -22,16 +22,6 @@ Total: **1,194** lines of code across **10** files in the top 5 languages.
 | Toml | 84 | 2 | 16 | 2 |
 | Markdown | 0 | 37 | 24 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **2.8 / 10**
-
-Lowest-scoring checks:
-
-- **Maintained** (2/10) — 3 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
-
 ## Source
 
 - **Upstream**: <https://github.com/kornelski/cavif-rs>
@@ -56,12 +46,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 1 | 0 | 2 | 0 | 0 | 1 |
-| last180d | 2026-06-01 | 1 | 0 | 3 | 0 | 1 | 3 |
-| 360d | 2025-12-03 | 1 | 0 | 3 | 1 | 2 | 9 |
-| last720d | 2024-12-08 | 1 | 5 | 6 | 11 | 4 | 28 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 0 | 0 | 2 | 0 | 0 | 1 |
+| last180d | 2026-06-02 | 1 | 0 | 3 | 0 | 1 | 3 |
+| 360d | 2025-12-04 | 1 | 0 | 3 | 1 | 2 | 9 |
+| last720d | 2024-12-09 | 1 | 5 | 6 | 11 | 4 | 28 |
 
 ## Release assets
 
@@ -79,4 +69,4 @@ Install metadata for cavif-rs lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:02:37Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:29:51Z._
