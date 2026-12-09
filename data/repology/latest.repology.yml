@@ -45,6 +45,17 @@
     - nettika@leaf.ninja
   licenses:
     - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: cavif
+  visiblename: cavif
+  version: 1.8.0
+  origversion: null
+  status: newest
+  summary: Encoder/converter CLI for AVIF images
+  maintainers:
+    - nettika@leaf.ninja
+  licenses:
+    - BSD-3-Clause
 - repo: nix_unstable
   srcname: cavif
   visiblename: cavif
