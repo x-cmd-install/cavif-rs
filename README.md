@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-27 | 1 | 0 | 3 | 0 | 1 | 3 |
-| 360d | 2025-12-29 | 1 | 0 | 3 | 1 | 3 | 9 |
-| last720d | 2025-01-03 | 1 | 0 | 4 | 10 | 5 | 16 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-28 | 1 | 0 | 3 | 0 | 1 | 3 |
+| 360d | 2025-12-30 | 1 | 0 | 3 | 1 | 3 | 9 |
+| last720d | 2025-01-04 | 1 | 0 | 4 | 10 | 5 | 16 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for cavif-rs lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:03:44Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:59:17Z._
